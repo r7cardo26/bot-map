@@ -1,0 +1,158 @@
+{
+  "generated_at": "2026-12-03T10:15:20-05:00",
+  "tz": "America/Lima",
+  "tz_abbr": "PET",
+  "clusters": [
+    {
+      "id": "correo-drive",
+      "name": "Correo y Drive",
+      "bots": [
+        {
+          "name": "Jefe Correo",
+          "role": "Coordina el correo",
+          "last_active": null,
+          "activity": null
+        },
+        {
+          "name": "Novedades Correo",
+          "role": "Resumen de novedades del correo",
+          "last_active": null,
+          "activity": null
+        },
+        {
+          "name": "Limpeza del Correo",
+          "role": "Limpieza de la bandeja",
+          "last_active": null,
+          "activity": null
+        },
+        {
+          "name": "Archivista Correo-Drive",
+          "role": "Archiva adjuntos en Drive",
+          "last_active": null,
+          "activity": null
+        }
+      ]
+    },
+    {
+      "id": "finanzas",
+      "name": "Finanzas",
+      "bots": [
+        {
+          "name": "Jefe Finanzas",
+          "role": "Coordina finanzas",
+          "last_active": null,
+          "activity": null
+        },
+        {
+          "name": "TC Asesor",
+          "role": "Asesor de tarjetas de crédito",
+          "last_active": null,
+          "activity": null
+        },
+        {
+          "name": "Ahorro",
+          "role": "Seguimiento de ahorro",
+          "last_active": null,
+          "activity": null
+        }
+      ]
+    },
+    {
+      "id": "chamba",
+      "name": "Chamba y negocio",
+      "bots": [
+        {
+          "name": "Postulaciones",
+          "role": "Postulaciones de trabajo",
+          "last_active": null,
+          "activity": null
+        },
+        {
+          "name": "Oportunidad De Negocio",
+          "role": "Ideas y oportunidades de negocio",
+          "last_active": null,
+          "activity": null
+        },
+        {
+          "name": "Redactor",
+          "role": "Redacción de textos",
+          "last_active": null,
+          "activity": null
+        }
+      ]
+    },
+    {
+      "id": "construir",
+      "name": "Construir bots y código",
+      "bots": [
+        {
+          "name": "Programador",
+          "role": "Cambios de código",
+          "last_active": null,
+          "activity": null
+        },
+        {
+          "name": "dr eggbot v2",
+          "role": "Construcción de bots",
+          "last_active": null,
+          "activity": null
+        },
+        {
+          "name": "Script This Routine",
+          "role": "Convierte rutinas en scripts",
+          "last_active": null,
+          "activity": null
+        },
+        {
+          "name": "Grok",
+          "role": "Asistente general",
+          "last_active": null,
+          "activity": null
+        }
+      ]
+    },
+    {
+      "id": "compras",
+      "name": "Compras y ofertas",
+      "bots": [
+        {
+          "name": "Deal Hunter",
+          "role": "Caza de ofertas",
+          "last_active": null,
+          "activity": null
+        },
+        {
+          "name": "Local Deals",
+          "role": "Ofertas locales",
+          "last_active": null,
+          "activity": null
+        }
+      ]
+    },
+    {
+      "id": "registro",
+      "name": "Registro y vida diaria",
+      "bots": [
+        {
+          "name": "Bitácora",
+          "role": "Registro diario",
+          "last_active": null,
+          "activity": null
+        },
+        {
+          "name": "Actividades Lima",
+          "role": "Actividades en Lima",
+          "last_active": null,
+          "activity": null
+        },
+        {
+          "name": "Live Bot Map",
+          "role": "Este mapa en vivo",
+          "last_active": null,
+          "activity": null
+        }
+      ]
+    }
+  ],
+  "projects": []
+}

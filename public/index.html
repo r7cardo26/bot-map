@@ -1,0 +1,29 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mapa de bots de Ricardo</title>
+<style>
+body{margin:0;font:15px/1.4 system-ui,sans-serif;background:#0f1419;color:#e6edf3}
+header{padding:20px 24px;border-bottom:1px solid #222c36;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px}
+h1{margin:0;font-size:22px}#clock,#upd{color:#8b98a5;font-size:13px}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;padding:20px 24px}
+section{background:#161d25;border:1px solid #222c36;border-radius:12px;padding:14px}
+h2{margin:0 0 10px;font-size:15px;color:#7cc4ff}
+.bot{display:flex;gap:10px;padding:8px 0;border-top:1px solid #222c36}.bot:first-of-type{border-top:0}
+.dot{width:10px;height:10px;border-radius:50%;margin-top:5px;background:#566;flex:none}.dot.on{background:#3fb950}.dot.rec{background:#d29922}
+.n{font-weight:600}.r{color:#8b98a5;font-size:13px}.a{font-size:13px}
+footer{padding:0 24px 24px;color:#6b7785;font-size:12px}
+</style><script src="config.js"></script></head><body>
+<header><h1>🤖 Mapa de bots de Ricardo</h1><div><span id="clock"></span> · <span id="upd"></span></div></header>
+<main id="m"></main><footer>Solo nombres, roles, horas y actividad genérica. Nunca contenido de mensajes.</footer>
+<script>
+const TZ=window.DISPLAY_TZ,AB=window.DISPLAY_TZ_ABBR;
+const fmt=(d)=>new Intl.DateTimeFormat("es-PE",{timeZone:TZ,dateStyle:"medium",timeStyle:"short"}).format(d)+" "+AB;
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function ago(d){const m=(Date.now()-d)/6e4;if(m<1)return"ahora";if(m<60)return"hace "+Math.round(m)+" min";if(m<1440)return"hace "+Math.round(m/60)+" h";return"hace "+Math.round(m/1440)+" d"}
+setInterval(()=>clock.textContent=fmt(new Date()),1000);clock.textContent=fmt(new Date());
+fetch("feed.json?"+Date.now()).then(r=>r.json()).then(f=>{
+upd.textContent="Actualizado "+fmt(new Date(f.generated_at));
+m.innerHTML=f.clusters.map(g=>`<section><h2>${esc(g.name)}</h2>`+g.bots.map(b=>{
+const t=b.last_active?new Date(b.last_active):null,mins=t?(Date.now()-t)/6e4:null;
+const c=mins==null?"":mins<60?"on":mins<1440?"rec":"";
+return `<div class="bot"><div class="dot ${c}"></div><div><div class="n">${esc(b.name)}</div><div class="r">${esc(b.role||"")}</div><div class="a">${t?esc(b.activity||"Activo")+" · "+ago(t)+" ("+fmt(t)+")":"Sin actividad registrada"}</div></div></div>`}).join("")+"</section>").join("")});
+</script></body></html>

@@ -1,0 +1,8 @@
+{"clusters":[
+{"id":"correo-drive","name":"Correo y Drive","bots":["Jefe Correo","Novedades Correo","Limpeza del Correo","Archivista Correo-Drive"]},
+{"id":"finanzas","name":"Finanzas","bots":["Jefe Finanzas","TC Asesor","Ahorro"]},
+{"id":"chamba","name":"Chamba y negocio","bots":["Postulaciones","Oportunidad De Negocio","Redactor"]},
+{"id":"construir","name":"Construir bots y código","bots":["Programador","dr eggbot v2","Script This Routine","Grok"]},
+{"id":"compras","name":"Compras y ofertas","bots":["Deal Hunter","Local Deals"]},
+{"id":"registro","name":"Registro y vida diaria","bots":["Bitácora","Actividades Lima","Live Bot Map"]}
+],"catch_all":{"id":"otros","name":"Otros"}}
