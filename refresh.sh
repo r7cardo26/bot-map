@@ -12,4 +12,7 @@ else
   git commit -qm "feed $(date -Iseconds)"
 fi
 : "${GITHUB_BOTMAP_TOKEN:?missing GITHUB_BOTMAP_TOKEN}"
-git -c http.extraHeader="AUTHORIZATION: bearer ${GITHUB_BOTMAP_TOKEN}" push origin main
+GIT_TERMINAL_PROMPT=0 \
+git -c credential.helper= \
+    -c credential.helper='!f() { echo "username=x-access-token"; echo "password=${GITHUB_BOTMAP_TOKEN}"; }; f' \
+    push origin main
